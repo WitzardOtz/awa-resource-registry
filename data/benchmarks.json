@@ -11,7 +11,7 @@
     ],
     "url": "https://artificialanalysis.ai/leaderboards/models",
     "caveats": "Composite: hides which kind of task a model is good at. Scores are per effort setting.",
-    "verified_at": "2026-12-05"
+    "verified_at": "2026-12-09"
   },
   {
     "id": "terminal-bench",
@@ -25,7 +25,7 @@
     ],
     "url": "https://www.tbench.ai/leaderboard",
     "caveats": "Each row pairs a model with an agent harness (Claude Code, Codex, Antigravity CLI...): it measures the pair, not the model alone. The board does not show who submitted each row.",
-    "verified_at": "2026-12-05"
+    "verified_at": "2026-12-09"
   },
   {
     "id": "remote-labor-index",
@@ -39,7 +39,7 @@
     ],
     "url": "https://labs.scale.com/leaderboard/rli",
     "caveats": "Rows carry no dates; the newest models may be missing.",
-    "verified_at": "2026-12-02"
+    "verified_at": "2026-12-09"
   },
   {
     "id": "swe-bench-pro",
