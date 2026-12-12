@@ -11,7 +11,7 @@
     ],
     "url": "https://artificialanalysis.ai/leaderboards/models",
     "caveats": "Composite: hides which kind of task a model is good at. Scores are per effort setting.",
-    "verified_at": "2026-12-09"
+    "verified_at": "2026-12-12"
   },
   {
     "id": "terminal-bench",
@@ -39,7 +39,7 @@
     ],
     "url": "https://labs.scale.com/leaderboard/rli",
     "caveats": "Rows carry no dates; the newest models may be missing.",
-    "verified_at": "2026-12-09"
+    "verified_at": "2026-12-12"
   },
   {
     "id": "swe-bench-pro",

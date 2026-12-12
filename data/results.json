@@ -12,7 +12,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": "Cost per task USD 26.54"
   },
   {
@@ -28,7 +28,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
     "measured_at": null,
-    "retrieved_at": "2026-12-05",
+    "retrieved_at": "2026-12-12",
     "note": "Cost per task USD 7.76"
   },
   {
@@ -44,7 +44,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
     "measured_at": null,
-    "retrieved_at": "2026-12-05",
+    "retrieved_at": "2026-12-12",
     "note": "Cost per task USD 10.04"
   },
   {
@@ -92,7 +92,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
     "measured_at": null,
-    "retrieved_at": "2026-12-05",
+    "retrieved_at": "2026-12-12",
     "note": "Cost per task USD 10.02"
   },
   {
@@ -108,7 +108,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
     "measured_at": null,
-    "retrieved_at": "2026-12-05",
+    "retrieved_at": "2026-12-12",
     "note": "Cost per task USD 3.16"
   },
   {
@@ -156,7 +156,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
     "measured_at": null,
-    "retrieved_at": "2026-12-05",
+    "retrieved_at": "2026-12-12",
     "note": null
   },
   {
@@ -172,7 +172,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
     "measured_at": null,
-    "retrieved_at": "2026-12-05",
+    "retrieved_at": "2026-12-12",
     "note": "Cost per task USD 2.06"
   },
   {
@@ -204,7 +204,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": "Cost per task USD 1.01"
   },
   {
@@ -476,7 +476,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://labs.scale.com/leaderboard/rli",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": "Automation rate"
   },
   {
@@ -492,7 +492,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://labs.scale.com/leaderboard/rli",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": "Automation rate"
   },
   {
@@ -508,7 +508,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://labs.scale.com/leaderboard/rli",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": "Automation rate"
   },
   {
@@ -524,7 +524,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://labs.scale.com/leaderboard/rli",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": "Automation rate"
   },
   {
@@ -540,7 +540,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": null
   },
   {
@@ -572,7 +572,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://labs.scale.com/leaderboard/rli",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": "Automation rate"
   },
   {
@@ -588,7 +588,7 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://labs.scale.com/leaderboard/rli",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": "Automation rate"
   },
   {
@@ -604,7 +604,23 @@
     "reported_by": "benchmark_maintainer",
     "source_url": "https://labs.scale.com/leaderboard/rli",
     "measured_at": null,
-    "retrieved_at": "2026-12-09",
+    "retrieved_at": "2026-12-12",
     "note": "Automation rate"
+  },
+  {
+    "model_id": "gpt-6.3-astra",
+    "benchmark_id": "aa-intelligence-index",
+    "benchmark_version": "v5",
+    "score": 64,
+    "unit": "index",
+    "config": {
+      "effort": "max",
+      "harness": null
+    },
+    "reported_by": "benchmark_maintainer",
+    "source_url": "https://artificialanalysis.ai/leaderboards/models",
+    "measured_at": null,
+    "retrieved_at": "2026-12-12",
+    "note": "Cost per task USD 6.13"
   }
 ]

@@ -19,7 +19,7 @@
     "retirement_not_before": "2027-11-09",
     "successor": null,
     "notes": "Adaptive thinking, always on. Vendor positions it for demanding reasoning and long-horizon agentic work.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "claude-fable-5-2",
     "name": "Claude Fable 5.2",
     "vendor": "anthropic",
@@ -73,7 +73,7 @@
     "retirement_not_before": "2027-09-22",
     "successor": null,
     "notes": "Adaptive thinking, always on. Offered in Antigravity through Vertex AI when the project has access.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "claude-opus-5-5",
     "name": "Claude Opus 5.5",
     "vendor": "anthropic",
@@ -127,7 +127,7 @@
     "retirement_not_before": "2027-09-28",
     "successor": null,
     "notes": "Adaptive thinking. Offered in Antigravity through Vertex AI when the project has access.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "claude-sonnet-5-5",
     "name": "Claude Sonnet 5.5",
     "vendor": "anthropic",
@@ -180,7 +180,7 @@
     "retirement_not_before": "2027-10-07",
     "successor": null,
     "notes": "Adaptive thinking. Vendor positions it for high-volume, latency-sensitive tasks.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "claude-haiku-5-5",
     "name": "Claude Haiku 5.5",
     "vendor": "anthropic",
@@ -235,7 +235,7 @@
     "retirement_not_before": "2027-11-09",
     "successor": null,
     "notes": "Same capabilities as Fable 5.2 without some safeguards; only for organizations verified through Anthropic programs.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "claude-mythos-5-2",
     "name": "Claude Mythos 5.2",
     "vendor": "anthropic",
@@ -279,7 +279,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Max input 922K tokens. Knowledge cutoff 2026-05-18. Reasoning effort 'none' is rejected. Vendor: for difficult professional projects.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "gpt-6.2-astra",
     "name": "GPT-6.2 Astra",
     "vendor": "openai",
@@ -330,7 +330,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Max input 922K tokens. Knowledge cutoff 2026-06-01. Reasoning effort 'none' is rejected. Vendor: efficient model for everyday work.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "gpt-6.2-sol",
     "name": "GPT-6.2 Sol",
     "vendor": "openai",
@@ -388,7 +388,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Computer-use focus (secondary source). Knowledge cutoff 2026-06-01. Standard price from the OpenAI model page; the pricing page lists it only in a discounted tier.",
-    "verified_at": "2026-11-25",
+    "verified_at": "2026-12-12",
     "id": "gpt-6.1-terra",
     "name": "GPT-6.1 Terra",
     "vendor": "openai",
@@ -530,7 +530,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "General availability 2026-11-10 after an earlier release to cybersecurity defenders. Vendor: strongest model; uses more tokens on hard problems. Gemini app and Antigravity access for AI Ultra subscribers. Max output 65,536 by default, up to 1,048,576 with long decode.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "gemini-4-carbon",
     "name": "Gemini 4 Carbon",
     "vendor": "google",
@@ -599,7 +599,7 @@
     "retirement_not_before": "2026-12-15",
     "successor": "gemini-4-carbon",
     "notes": "Announced 2026-09-30, generally available 2026-10-13. Vendor: better fit than Carbon for most software engineering and knowledge work. Max output 65,536 by default, up to 1,048,576 with long decode. Deprecated: from 2026-12-15 it is no longer selectable in AI Studio and API requests route to Gemini 4 Carbon at Carbon rates.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "gemini-4-argon",
     "name": "Gemini 4 Argon",
     "vendor": "google",
@@ -678,7 +678,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Vendor: fast, cost-efficient daily driver for agentic workflows. Effort levels are Google's thinking levels. Max output 65,536 by default, up to 1,048,576 with long decode.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "gemini-4-hydrogen",
     "name": "Gemini 4 Hydrogen",
     "vendor": "google",
@@ -727,7 +727,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Preview from 2026-10-06; model card 2026-11-05. Open weights, also served through the Mistral API. Context window from a secondary source.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "mistral-large-4",
     "name": "Mistral Large 4",
     "vendor": "mistral",
@@ -776,7 +776,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Open weights (Apache 2.0), also served through the Mistral API. Context window from a secondary source. Cached-input price not listed on the Mistral pricing page.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "mistral-small-4",
     "name": "Mistral Small 4",
     "vendor": "mistral",
@@ -828,7 +828,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Max input 922K tokens. Knowledge cutoff 2026-05-18. Vendor: most efficient model for focused, high-volume tasks. Release date and ChatGPT/Codex availability from a secondary source.",
-    "verified_at": "2026-11-25",
+    "verified_at": "2026-12-12",
     "id": "gpt-6-luna",
     "name": "GPT-6 Luna",
     "vendor": "openai",
@@ -883,7 +883,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Released 2026-11-18. Vendor: balances depth and efficiency, between Carbon and Hydrogen. Model card: 1M combined input-output context, up to 64K default output, up to 1M with long decode. Status label not stated on pages read; listed with standard paid prices on the Gemini API pricing page.",
-    "verified_at": "2026-12-09",
+    "verified_at": "2026-12-12",
     "id": "gemini-4-neon",
     "name": "Gemini 4 Neon",
     "vendor": "google",
@@ -920,6 +920,63 @@
         "url": "https://antigravity.google/docs/changelog/",
         "type": "vendor",
         "title": "Antigravity changelog"
+      }
+    ]
+  },
+  {
+    "status": "ga",
+    "weights": "closed",
+    "context_window": 1050000,
+    "max_output": 128000,
+    "effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "default_effort": null,
+    "surfaces": [
+      "api",
+      "chatgpt_work",
+      "codex"
+    ],
+    "retirement_not_before": null,
+    "successor": null,
+    "notes": "Max input 922K tokens. Knowledge cutoff 2026-05-18. Persistent reasoning option: omit reasoning effort. Vendor: flagship for the hardest projects (complex coding, visual design, research). Release date not stated on vendor pages. Fast mode supported, Ultrafast not. Release date from press (secondary source).",
+    "verified_at": "2026-12-12",
+    "id": "gpt-6.3-astra",
+    "name": "GPT-6.3 Astra",
+    "vendor": "openai",
+    "released": "2026-12-11",
+    "api_ids": [
+      "gpt-6.3-astra"
+    ],
+    "pricing": [
+      {
+        "currency": "USD",
+        "unit": "per_1m_tokens",
+        "input": 8,
+        "output": 40,
+        "cached_input": 0.4,
+        "note": "Above 272K input tokens (whole request): input 16, cached 0.8, output 60. Batch 50%, fast mode 2x."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "type": "vendor",
+        "title": "OpenAI model page: gpt-6.3-astra"
+      },
+      {
+        "url": "https://developers.openai.com/api/docs/pricing",
+        "type": "vendor",
+        "title": "OpenAI API pricing"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+        "type": "secondary",
+        "title": "CNBC: OpenAI announces GPT-6.3 Astra"
       }
     ]
   }
