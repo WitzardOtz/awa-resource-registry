@@ -19,7 +19,7 @@
     "retirement_not_before": "2027-11-09",
     "successor": null,
     "notes": "Adaptive thinking, always on. Vendor positions it for demanding reasoning and long-horizon agentic work.",
-    "verified_at": "2026-12-19",
+    "verified_at": "2026-12-22",
     "id": "claude-fable-5-2",
     "name": "Claude Fable 5.2",
     "vendor": "anthropic",
@@ -72,8 +72,8 @@
     ],
     "retirement_not_before": "2027-09-22",
     "successor": null,
-    "notes": "Adaptive thinking, always on. Offered in Antigravity through Vertex AI when the project has access.",
-    "verified_at": "2026-12-19",
+    "notes": "Adaptive thinking, always on. Offered in Antigravity through Vertex AI when the project has access. Superseded in the lineup by Opus 5.6 (2026-12-21); not deprecated.",
+    "verified_at": "2026-12-22",
     "id": "claude-opus-5-5",
     "name": "Claude Opus 5.5",
     "vendor": "anthropic",
@@ -127,7 +127,7 @@
     "retirement_not_before": "2027-09-28",
     "successor": null,
     "notes": "Adaptive thinking. Offered in Antigravity through Vertex AI when the project has access.",
-    "verified_at": "2026-12-19",
+    "verified_at": "2026-12-22",
     "id": "claude-sonnet-5-5",
     "name": "Claude Sonnet 5.5",
     "vendor": "anthropic",
@@ -180,7 +180,7 @@
     "retirement_not_before": "2027-10-07",
     "successor": null,
     "notes": "Adaptive thinking. Vendor positions it for high-volume, latency-sensitive tasks.",
-    "verified_at": "2026-12-19",
+    "verified_at": "2026-12-22",
     "id": "claude-haiku-5-5",
     "name": "Claude Haiku 5.5",
     "vendor": "anthropic",
@@ -235,7 +235,7 @@
     "retirement_not_before": "2027-11-09",
     "successor": null,
     "notes": "Same capabilities as Fable 5.2 without some safeguards; only for organizations verified through Anthropic programs.",
-    "verified_at": "2026-12-19",
+    "verified_at": "2026-12-22",
     "id": "claude-mythos-5-2",
     "name": "Claude Mythos 5.2",
     "vendor": "anthropic",
@@ -330,7 +330,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Max input 922K tokens. Knowledge cutoff 2026-06-01. Reasoning effort 'none' is rejected. Vendor: efficient model for everyday work.",
-    "verified_at": "2026-12-19",
+    "verified_at": "2026-12-22",
     "id": "gpt-6.2-sol",
     "name": "GPT-6.2 Sol",
     "vendor": "openai",
@@ -944,7 +944,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Max input 922K tokens. Knowledge cutoff 2026-05-18. Persistent reasoning option: omit reasoning effort. Vendor: flagship for the hardest projects (complex coding, visual design, research). Release date not stated on vendor pages. Fast mode supported, Ultrafast not. Release date from press (secondary source).",
-    "verified_at": "2026-12-19",
+    "verified_at": "2026-12-22",
     "id": "gpt-6.3-astra",
     "name": "GPT-6.3 Astra",
     "vendor": "openai",
@@ -993,7 +993,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Public preview from 2026-12-17 (Mistral changelog). Open weights, also served through the Mistral API. Max output stated as 256K tokens. Mistral lists the API id also as mistral-5-0-flash.",
-    "verified_at": "2026-12-19",
+    "verified_at": "2026-12-22",
     "id": "mistral-5-flash",
     "name": "Mistral 5 Flash",
     "vendor": "mistral",
@@ -1040,7 +1040,7 @@
     "retirement_not_before": null,
     "successor": null,
     "notes": "Public preview from 2026-12-17 (Mistral changelog). Open weights, also served through the Mistral API. Max output stated as 256K tokens. Mistral lists the API id also as mistral-5-0-nano.",
-    "verified_at": "2026-12-19",
+    "verified_at": "2026-12-22",
     "id": "mistral-5-nano",
     "name": "Mistral 5 Nano",
     "vendor": "mistral",
@@ -1071,6 +1071,112 @@
         "url": "https://docs.mistral.ai/resources/changelogs",
         "type": "vendor",
         "title": "Mistral changelog"
+      }
+    ]
+  },
+  {
+    "status": "ga",
+    "weights": "closed",
+    "context_window": 1000000,
+    "max_output": 128000,
+    "effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ],
+    "default_effort": "medium",
+    "surfaces": [
+      "api",
+      "claude_apps"
+    ],
+    "retirement_not_before": "2027-12-21",
+    "successor": null,
+    "notes": "Adaptive thinking, always on (requests that turn it off return an error). Reliable knowledge cutoff Oct 2026. Fast mode up to 2.5x speed at $8 / $40. A classifier on Opus 5.6 declines help with LLM pretraining; safeguards can reroute requests to earlier models. Vendor: for the hardest coding, long agentic work, vision and spatial tasks.",
+    "verified_at": "2026-12-22",
+    "id": "claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "vendor": "anthropic",
+    "released": "2026-12-21",
+    "api_ids": [
+      "claude-opus-5-6"
+    ],
+    "pricing": [
+      {
+        "currency": "USD",
+        "unit": "per_1m_tokens",
+        "input": 4,
+        "output": 20
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+        "type": "vendor",
+        "title": "Claude models overview"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "type": "vendor",
+        "title": "Claude model deprecations"
+      },
+      {
+        "url": "https://www.anthropic.com/news/claude-opus-5-6",
+        "type": "vendor",
+        "title": "Anthropic: Claude Opus 5.6 and Sonnet 5.6"
+      }
+    ]
+  },
+  {
+    "status": "ga",
+    "weights": "closed",
+    "context_window": 1000000,
+    "max_output": 128000,
+    "effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ],
+    "default_effort": "medium",
+    "surfaces": [
+      "api",
+      "claude_apps"
+    ],
+    "retirement_not_before": "2027-12-21",
+    "successor": null,
+    "notes": "Adaptive thinking, always on (requests that turn it off return an error). Reliable knowledge cutoff Oct 2026. Default model on the Free plan of claude.ai. Vendor: everyday model for high-volume work; Low effort is still stronger than Sonnet 5.5. Safeguards can reroute requests to earlier models.",
+    "verified_at": "2026-12-22",
+    "id": "claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6",
+    "vendor": "anthropic",
+    "released": "2026-12-21",
+    "api_ids": [
+      "claude-sonnet-5-6"
+    ],
+    "pricing": [
+      {
+        "currency": "USD",
+        "unit": "per_1m_tokens",
+        "input": 2,
+        "output": 10
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+        "type": "vendor",
+        "title": "Claude models overview"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "type": "vendor",
+        "title": "Claude model deprecations"
+      },
+      {
+        "url": "https://www.anthropic.com/news/claude-opus-5-6",
+        "type": "vendor",
+        "title": "Anthropic: Claude Opus 5.6 and Sonnet 5.6"
       }
     ]
   }

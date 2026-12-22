@@ -1,18 +1,18 @@
 [
   {
-    "id": "anthropic-start-with-opus-5-5",
+    "id": "anthropic-start-with-opus-5-6",
     "vendor": "anthropic",
     "models": [
-      "claude-opus-5-5",
+      "claude-opus-5-6",
       "claude-fable-5-2"
     ],
-    "statement": "Start with Claude Opus 5.5 for most workloads. Use Claude Fable 5.2 for demanding reasoning and long-horizon agentic work, or when Opus 5.5 at higher effort still falls short in your evals.",
+    "statement": "Start with Claude Opus 5.6 for most workloads. Use Claude Fable 5.2 for demanding reasoning and long-horizon agentic work, or when Opus 5.6 at higher effort still falls short in your evals.",
     "source": {
       "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
       "type": "vendor",
       "title": "Claude models overview"
     },
-    "verified_at": "2026-11-25"
+    "verified_at": "2026-12-22"
   },
   {
     "id": "anthropic-fable-5-2-effort",
@@ -101,5 +101,19 @@
       "title": "Antigravity: Gemini 4 Neon in Google Antigravity"
     },
     "verified_at": "2026-11-21"
+  },
+  {
+    "id": "anthropic-sonnet-5-6-everyday",
+    "vendor": "anthropic",
+    "models": [
+      "claude-sonnet-5-6"
+    ],
+    "statement": "Sonnet 5.6 is the everyday model for high-volume work such as routine checks, code review and bug fixes. Medium effort suits parallel backlog work; Low effort suits cost-sensitive use and is still stronger than Sonnet 5.5.",
+    "source": {
+      "url": "https://www.anthropic.com/news/claude-opus-5-6",
+      "type": "vendor",
+      "title": "Anthropic: Claude Opus 5.6 and Sonnet 5.6"
+    },
+    "verified_at": "2026-12-22"
   }
 ]

@@ -7,11 +7,12 @@
     "maintainer": "Artificial Analysis",
     "independence": "independent",
     "versions": [
-      "v5"
+      "v5",
+      "v5.1"
     ],
     "url": "https://artificialanalysis.ai/leaderboards/models",
-    "caveats": "Composite: hides which kind of task a model is good at. Scores are per effort setting.",
-    "verified_at": "2026-12-16"
+    "caveats": "Composite: hides which kind of task a model is good at. Scores are per effort setting. The board does not show its version: v5.1 comes from press coverage (The Decoder, 2026-12-21). Scores recorded as v5 can differ from the same model on the current board.",
+    "verified_at": "2026-12-22"
   },
   {
     "id": "terminal-bench",
@@ -39,7 +40,7 @@
     ],
     "url": "https://labs.scale.com/leaderboard/rli",
     "caveats": "Rows carry no dates; the newest models may be missing.",
-    "verified_at": "2026-12-16"
+    "verified_at": "2026-12-22"
   },
   {
     "id": "swe-bench-pro",
@@ -53,7 +54,7 @@
     ],
     "url": "https://labs.scale.com/leaderboard/swe_bench_pro",
     "caveats": "At the last check the official board listed no model released after early 2026. Do not copy vendor-reported scores as if they were board results.",
-    "verified_at": "2026-12-05"
+    "verified_at": "2026-12-22"
   },
   {
     "id": "swe-rebench",
@@ -66,8 +67,8 @@
       "v2"
     ],
     "url": "https://swe-rebench.com/",
-    "caveats": "Task window 2026-05-15 to 2026-07-01 at the last check: no model released after June 2026 is listed yet.",
-    "verified_at": "2026-12-05"
+    "caveats": "The board now lists models released after June 2026 (Claude 5.x, GPT-6.x, Gemini 4). The page's task-window dates are ambiguous. Rows show effort only.",
+    "verified_at": "2026-12-22"
   },
   {
     "id": "arena-text",
